@@ -200,6 +200,20 @@ hr {
     margin: 3px 0 0;
 }
 
+.entry-jmp {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent-faint);
+    border-radius: 2px;
+    padding: 2px 7px;
+    margin: 7px 0 0;
+    line-height: 1.5;
+}
+
 /* -------------------------------------------------------------------------
    Abstract / description accordion
    ------------------------------------------------------------------------- */

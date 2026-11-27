@@ -9,8 +9,8 @@ enableRobotsTXT: true
 social:
     # twitter: your_handle  # add your Twitter/X handle if you have one
 
-taxonomies:
-    tag: tags
+taxonomies: {}
+disableKinds: ["taxonomy", "term"]
 
 menu:
     main:
@@ -20,22 +20,9 @@ menu:
           - name: Research
             url: /papers/
             weight: 2
-          # - name: Code
-          #   url: /code/
-          #   weight: 3            
           - name: CV
             url: /cvsep2026.pdf
             weight: 3
-        #   # weight: 1
-        # - name: Design
-        #   url: /design/
-        #   weight: 3
-        # - name: Tags
-        #   url: /tags/
-        #   weight: 5     
-        # - name: Newsletter
-        #   url: https://pmichaillat.substack.com
-        #   weight: 4
 
 params:
     description: "Emilien Akotenou is a Ph.D. Candidate in Economics at the University of Oklahoma and an applied microeconomist working on development economics, digital economics, conflict, and inequality of opportunity in sub-Saharan Africa."
