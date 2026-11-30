@@ -7,11 +7,11 @@ description: "Research Papers"
 <h2 class="sec-head">Working Papers</h2>
 
 <div class="entry-item">
-<h3 class="entry-title">Does Internet Expansion Improve Employment and Health Outcomes? Evidence from Broadband Rollout in Kenya</h3>
+<h3 class="entry-title">Does Broadband Internet Reduce Fertility? Evidence from Kenya</h3>
 <p class="entry-meta">Emilien Akotenou</p>
 <p class="entry-jmp">Job Market Paper</p>
 <button class="accordion">Abstract</button>
-<div class="panel"><p>High fertility rates remain a binding constraint on women's labor market participation in sub-Saharan Africa. This paper asks whether digital infrastructure can reduce this constraint. Exploiting the staggered rollout of fiber optic backbone nodes following Kenya's 2009 submarine cable arrival, I construct a woman-by-year panel from Demographic and Health Survey birth histories and define treatment as residing within 10 kilometers of an active node. Two-way fixed effects and Callaway-Sant'Anna (2021) estimates show that broadband exposure reduces the likelihood of giving birth by 0.7–1.0 percentage points and widens birth spacing. Node arrival shifts women into non-agricultural employment, raising the opportunity cost of childbearing through both the labor market and information channels. Instrumental variable estimates using road network proximity confirm robustness to endogenous placement. Digital infrastructure reduces barriers to women's economic participation.</p></div>
+<div class="panel"><p>Over the past decades, fertility has declined rapidly and at the same time, we have seen a significant expansion of broadband internet across sub-Saharan Africa. This digital infrastructure exposes individuals to global information and alternative norms which may affect attitudes and behaviors. This paper asks whether digital infrastructure contributes to this reduction. I exploit the staggered rollout of fiber-optic backbone nodes following Kenya's 2009 submarine cable arrival. Using a constructed 34-year, individual-level panel data set from the Demographic and Health Survey birth histories module and Callaway-Sant'Anna (2021) framework, I show that broadband internet exposure reduces the likelihood of giving birth by 0.8 to 2.6 percentage points and widens birth spacing. This exposure is also associated with an increase in use of contraceptive methods and an increase in non-agricultural employment for women, suggesting that digital infrastructure reduces fertility both through information on reproductive health and the creation of jobs for women, which can be seen as an increase in the opportunity cost of having a child.</p></div>
 </div>
 
 <div class="entry-item">
